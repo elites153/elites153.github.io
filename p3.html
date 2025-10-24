@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="vip-crown-svgrepo-com.svg">
+</head>
+<body>
+    <header>
+        <div class="l">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="marca">
+                <img src="vip-svgrepo-com.svg" alt="Logo de elites, control y manipulación de la realidad" class="logo">
+                <span class="name">ÉLITES</span>
+            </div>
+        </div>
+        <div class="r">
+            <a href="#" class="icons-header">
+                <img src="icons/chat.svg" alt="chat">
+            </a>
+            <a href="#" class="icons-header">
+                <img src="icons/question.svg" alt="question">
+            </a>
+            <a href="#" class="icons-header">
+                <img src="icons/notification.svg" alt="notification">
+            </a>
+            <img src="icon-7797704_640.png" alt="img-usuario" class="user">
+        </div>
+    </header>
+    <div class="sidebar" id="sidebar">
+        <nav>      
+            <ul>
+                <li>
+                    <a href="#">
+                        <img src="icons/search.svg" alt="">
+                        <span>Buscar</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="p.html">
+                        <img src="icons/home.svg" alt="">
+                        <span>Página de Inicio</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="p2.html">
+                        <img src="icons/file.svg" alt="">
+                        <span>Materias relacionadas</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="p3.html" class="selected">
+                        <img src="icons/megaphone.svg" alt="">
+                        <span>Propuesta y Aplicaciones</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="p4.html">
+                        <img src="icons/wallet.svg" alt="">
+                        <span>Contactanos</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <main id="main">
+        <section class="ban">
+            <h1>Propuesta y Aplicaciones</h1>
+            <p>Elites, control y manipulacion de la realidad</p>
+        </section>
+
+        <h1>Encuestas</h1>
+
+        <div class="card-container">
+            <div class="card">
+                <div class="front">
+                    <h1>¿Quién cree que controla principalmente los medios de comunicación masivos (TV, periódicos, radio)</h1>
+                    <div class="chart"></div>
+                </div>
+                <div class="back">
+                    <h1>Resultados</h1>
+                    <ul class="results-1">
+                        <li>56% Gobiernos o élites políticas</li>
+                        <li>4% Usuarios y público general</li>
+                        <li>4% Periodistas independientes</li>
+                        <li>36% Corporaciones privadas</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card">
+                <div class="front">
+                    <h1>¿Consume noticias principalmente de medios tradicionales o redes sociales?</h1>
+                    <div class="chart1"></div>
+                </div>
+                <div class="back">
+                    <h1>Resultados</h1>
+                    <ul class="results-2">
+                        <li>8% Medios tradicionales</li>
+                        <li>64% Redes sociales</li>
+                        <li>28% Ambos por igual</li>
+                    </ul>                    
+                </div>
+            </div>
+            <div class="card">
+                <div class="front">
+                    <h1>¿Cree que las élites usan algoritmos en redes sociales para promover narrativas que benefician sus intereses?</h1>
+                    <div class="chart2"></div>
+                </div>
+                <div class="back">
+                    <h1>Resultados</h1>
+                    <ul class="results-3">
+                        <li>56% Sí, frecuentemente</li>
+                        <li>36% A veces</li>
+                        <li>8% Rara vez</li>
+                        <li>0% No</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card">
+                <div class="front">
+                    <h1>¿En que punto las redes sociales influyen en su opinión sobre temas políticos o sociales?</h1><h1 class="esca">(Escala 1-5)</h1>
+                    <div class="chart3"></div>
+                </div>
+                <div class="back">
+                    <h1>Resultados</h1>
+                    <ul class="results-4">
+                        <li>12% 1</li>
+                        <li>20% 2</li>
+                        <li>24% 3</li>
+                        <li>28% 4</li>
+                        <li>16% 5</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <h1>¿Conoce cuan afectado estas?</h1>
+        
+        <div class="contenedor-quiz">
+            <h1>¿Cuánto te afectan las ÉLITES?</h1>
+            <p>Responde las preguntas para evaluar tu nivel de influencia.</p>
+            
+            <div id="juego-quiz">
+                <div class="pregunta-quiz activa-quiz" data-pregunta="0">
+                    <p>1. ¿Confías en los medios masivos?</p>
+                    <button onclick="responder(0, 0)">Nunca</button>
+                    <button onclick="responder(0, 1)">A veces</button>
+                    <button onclick="responder(0, 2)">Siempre</button>
+                </div>
+                
+                <div class="pregunta-quiz" data-pregunta="1">
+                    <p>2. ¿Pasas mucho tiempo en redes sociales?</p>
+                    <button onclick="responder(1, 0)">Poco</button>
+                    <button onclick="responder(1, 1)">Medio</button>
+                    <button onclick="responder(1, 2)">Mucho</button>
+                </div>
+                
+                <div class="pregunta-quiz" data-pregunta="2">
+                    <p>3. ¿Crees que las élites controlan la info?</p>
+                    <button onclick="responder(2, 0)">No</button>
+                    <button onclick="responder(2, 1)">Tal vez</button>
+                    <button onclick="responder(2, 2)">Sí</button>
+                </div>
+            </div>
+            
+            <div id="fin-quiz">
+                <h2 id="texto-puntos"></h2>
+                <p id="desc-nivel"></p>
+                <button onclick="reiniciar()">Reiniciar</button>
+            </div>
+        </div>
+
+        <section id="bbb">
+        <div class="propuesta-card">
+            <h1>Educación Crítica</h1>
+            <p>Integrar módulos curriculares para analizar técnicas de manipulación, como polarización y sesgos cognitivos.</p>
+            <p class="aplicacion"><strong>Aplicación:</strong> Plataformas interactivas con simulaciones de noticias falsas; capacitar la mayor cantidad de educadores anuales, reduciendo credulidad en 20% (encuestas pre/post).</p>
+        </div>
+        
+        <div class="propuesta-card">
+            <h1>Redes Autónomas</h1>
+            <p>Fomentar ecosistemas digitales soberanos con blockchain para verificación distribuida, eliminando algoritmos propietarios.</p>
+            <p class="aplicacion"><strong>Aplicación:</strong> App móvil con foros moderados por comunidades; meta: 50.000 usuarios en 1 año, midiendo retención por participación activa.</p>
+        </div>
+        
+        <div class="propuesta-card">
+            <h1>Transparencia Total</h1>
+            <p>Impulsar normativas para auditorías públicas de algoritmos en plataformas, asegurando equidad informativa.</p>
+            <p class="aplicacion"><strong>Aplicación:</strong> Observatorio colaborativo con informes trimestrales sobre desinformación; impacto: Influir en debates importantes en un año.</p>
+        </div>
+        
+        <div class="propuesta-card">
+            <h1>Despertar Colectivo</h1>
+            <p>Diseñar campañas multimedia que expongan casos reales de manipulación, fomentando diálogos inclusivos.</p>
+            <p class="aplicacion"><strong>Aplicación:</strong> "Semanas de verificación" con webinars y podcasts; evaluación: +15% engagement comunitario vía métricas éticas.</p>
+        </div>
+    </section>
+
+        <footer>&copy;Damari | 2025. Derechos reservados</footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

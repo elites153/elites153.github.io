@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="vip-crown-svgrepo-com.svg">
+</head>
+<body>
+    <header>
+        <div class="l">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="marca">
+                <img src="vip-svgrepo-com.svg" alt="Logo de elites, control y manipulación de la realidad" alt="Icono élites" class="logo">
+                <span class="name">ÉLITES</span>
+            </div>
+        </div>
+        <div class="r">
+            <a href="#" class="icons-header">
+                <img src="icons/chat.svg" alt="chat">
+            </a>
+            <a href="#" class="icons-header">
+                <img src="icons/question.svg" alt="question">
+            </a>
+            <a href="#" class="icons-header">
+                <img src="icons/notification.svg" alt="notification">
+            </a>
+            <img src="icon-7797704_640.png" alt="img-usuario" class="user">
+        </div>
+    </header>
+    <div class="sidebar" id="sidebar">
+        <nav>      
+            <ul>
+                <li>
+                    <a href="#">
+                        <img src="icons/search.svg" alt="">
+                        <span>Buscar</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="p.html">
+                        <img src="icons/home.svg" alt="">
+                        <span>Página de Inicio</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="p2.html">
+                        <img src="icons/file.svg" alt="">
+                        <span>Materias relacionadas</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="p3.html">
+                        <img src="icons/megaphone.svg" alt="">
+                        <span>Propuesta y Aplicaciones</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="p4.html" class="selected">
+                        <img src="icons/wallet.svg" alt="">
+                        <span>Contactanos</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <main id="main">
+        <section class="ban">
+            <h1>Contáctanos</h1>
+            <p>Elites, control y manipulacion de la realidad</p>
+        </section>
+
+        <div class="conten">
+            <div class="form-container">
+                <div class="form">
+                    <form action="">
+                        <h2>Contactanos</h2>
+                        <p>Contactanos mediante este formulario.</p>
+                        <div class="input-container">
+                            <label for="email">Correo electronico</label>
+                            <input id="email" type="email" placeholder="tuusuario@gmail.com">
+                        </div>
+                        <div class="input-container">
+                            <label for="telefono">Telefono</label>
+                            <input id="telefono" type="number" placeholder="Ingrese su número de telefono">
+                        </div>
+                        <div class="input-container">
+                            <label for="nombre">Nombre</label>
+                            <input id="nombre" type="text" placeholder="Ingrese su nombre">
+                        </div>
+                        <div class="input-container">
+                            <label for="miembro">Miembro a contactar</label>
+                            <input id="miembro" type="text" placeholder="Ingrese el miembro a contactar">
+                        </div>
+                        <button onclick="agendar()" type="button">ENVIAR</button>
+                    </form>
+                </div>
+            </div>
+            <div class="banner">
+                <h1>Nuestros miembros</h1>
+                <section class="container">
+                    <div class="slider-wrapper">
+                        <div class="slider">
+                            <div>
+                                <img id="slide-1" src="MARIA JOSE OCHOA DEL RIO.jpg" alt="Imagen de María Jose Ochoa del Rio">
+                                <p>María José Ochoa del Río</p>
+                            </div>
+                            <div>
+                                <img id="slide-2" src="DAVID MARTINEZ.jpg" alt="Imagen de David Martinez Castro">
+                                <p>David Martínez Castro</p>
+                            </div>
+                            <div>
+                                <img id="slide-3" src="RICARDO BOTERO.jpg" alt="Imagen de Ricardo Alejandro Botero Hernandez">
+                                <p>Ricardo Alejandro Botero Hernández</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <div id="coso"></div>
+        
+        <div class="dama">
+            <h1>Ir a las diapositivas</h1>
+            <a href="ELITES.pdf" download="">Ver presentación</a>
+        </div>
+
+        <footer>&copy;Damari | 2025. Derechos reservados</footer>
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>
